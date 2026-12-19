@@ -1,4 +1,4 @@
-# NetSentinel
+﻿# NetSentinel
 ### Intelligent Network Discovery & Security Assessment Platform
 
 NetSentinel is a web-based cybersecurity platform designed to discover active devices on private networks, identify exposed TCP ports and services, and evaluate potential security risks through a rule-based assessment engine.
@@ -138,7 +138,7 @@ Nmap must be installed and accessible through the system PATH.
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/abdelghafourkaai12/NetSentinel.git
 cd NetSentinel
 ```
 
@@ -272,7 +272,7 @@ Developed as a cybersecurity and network security project.
 
 ---
 
-**NetSentinel — Discover. Assess. Secure.**
+**NetSentinel â€” Discover. Assess. Secure.**
 
 ## Screenshots
 
@@ -293,3 +293,4 @@ Developed as a cybersecurity and network security project.
 
 ### HTML Report
 ![HTML Report](screenshots/06-HTML-report.png)
+
