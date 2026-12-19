@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 *.pyo
@@ -27,7 +27,15 @@ Thumbs.db
 # Generated files
 *.log
 
-# Local development backups and template files
-/frontend/backup-before-reports/
-/frontend/README.md
-/backend/test_discovery.py
+# Generated scan reports (they contain internal IPs and scan results)
+reports/*
+!reports/.gitkeep
+*.xlsx
+netsentinel-scan-*
+
+# Local test data
+*.pcap
+.pytest_cache/
+
+# Local backups
+frontend/backup-before-reports/
